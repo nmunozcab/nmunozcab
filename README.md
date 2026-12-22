@@ -26,6 +26,8 @@ Primero entendemos cómo funciona tu negocio; después elegimos la solución ade
 
 ## Proyectos y capacidades
 
+[**Explora mi portafolio público de casos y demostraciones**](https://github.com/nmunozcab/portafolio) · Fichas e imágenes ilustrativas, con datos ficticios.
+
 | Proyecto | Problema que aborda |
 | --- | --- |
 | Gestión de comunidades y parcelas | Centralizar cobros, pagos, conciliación y reportes. |
