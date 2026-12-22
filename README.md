@@ -10,6 +10,7 @@ Tecnología para simplificar tu negocio. Ayudo a las organizaciones a modernizar
 - Desarrollo de soluciones digitales a medida e integración de sistemas.
 - Inteligencia artificial aplicada al negocio.
 - Análisis de datos, reportes, control de gestión y calidad de datos.
+- Modernización de la ofimática, automatización de planillas, documentos y flujos de trabajo colaborativos.
 
 ## Proyectos y capacidades
 
@@ -26,6 +27,11 @@ Los proyectos se presentan a nivel conceptual; sus repositorios de trabajo y dat
 
 Ingeniero en Computación e Informática · Contador Auditor
 
-Python · SQL · PySpark · Databricks · Azure · Power BI · Automatización · IA
+| Área | Herramientas |
+| --- | --- |
+| Nube e integración | Microsoft Azure · Google Cloud · APIs |
+| Ingeniería y análisis de datos | Python · SQL · PySpark · Databricks · Power BI |
+| Productividad y ofimática | Microsoft 365 · Excel · Word · PowerPoint · Google Workspace |
+| Digitalización | Automatización de procesos · IA aplicada · Desarrollo de soluciones |
 
 **Conversemos sobre cómo modernizar tu negocio.**
