@@ -1,16 +1,31 @@
-## Hi there 👋
+# Nicolás Muñoz Cabello
 
-<!--
-**nmunozcab/nmunozcab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Consultoría en transformación digital y gestión empresarial**
 
-Here are some ideas to get you started:
+Tecnología para simplificar tu negocio. Ayudo a las organizaciones a modernizar sus procesos, reducir tareas manuales y tomar mejores decisiones mediante datos y automatización.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Servicios
+
+- Diagnóstico y digitalización de procesos administrativos y operacionales.
+- Desarrollo de soluciones digitales a medida e integración de sistemas.
+- Inteligencia artificial aplicada al negocio.
+- Análisis de datos, reportes, control de gestión y calidad de datos.
+
+## Proyectos y capacidades
+
+| Proyecto | Problema que aborda |
+| --- | --- |
+| Gestión de comunidades y parcelas | Centralizar cobros, pagos, conciliación y reportes. |
+| Automatización de auditorías y reportes | Extraer información autorizada de sistemas web, conservar cambios e integrar evidencias para revisión. |
+| Radar de información | Automatizar la recopilación, clasificación y preparación de contenidos. |
+| Orquestación de agentes de IA | Coordinar asistentes especializados para revisar y resolver tareas. |
+
+Los proyectos se presentan a nivel conceptual; sus repositorios de trabajo y datos permanecen privados.
+
+## Formación y enfoque técnico
+
+Ingeniero en Computación e Informática · Contador Auditor
+
+Python · SQL · PySpark · Databricks · Azure · Power BI · Automatización · IA
+
+**Conversemos sobre cómo modernizar tu negocio.**
