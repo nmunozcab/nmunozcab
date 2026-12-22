@@ -2,7 +2,19 @@
 
 **Consultoría en transformación digital y gestión empresarial**
 
-Tecnología para simplificar tu negocio. Ayudo a las organizaciones a modernizar sus procesos, reducir tareas manuales y tomar mejores decisiones mediante datos y automatización.
+Tecnología para simplificar tu negocio. Ayudo a las empresas a modernizar sus procesos, reducir costos y tomar mejores decisiones mediante soluciones tecnológicas adaptadas a sus necesidades.
+
+[**Visita mi tarjeta digital y conversemos sobre tu negocio**](https://nicolas-munoz-cabello.vercel.app/)
+
+## ¿Qué problemas puedo ayudarte a resolver?
+
+- Planillas que requieren copiar y pegar datos repetidamente.
+- Información de ventas, gastos y caja dispersa en distintas herramientas.
+- Pedidos y tareas sin seguimiento centralizado.
+- Sistemas que entregan cifras diferentes.
+- Preguntas repetitivas que consumen tiempo de tu equipo.
+
+Primero entendemos cómo funciona tu negocio; después elegimos la solución adecuada.
 
 ## Servicios
 
@@ -34,4 +46,4 @@ Ingeniero en Computación e Informática · Contador Auditor
 | Productividad y ofimática | Microsoft 365 · Excel · Word · PowerPoint · Google Workspace |
 | Digitalización | Automatización de procesos · IA aplicada · Desarrollo de soluciones |
 
-**Conversemos sobre cómo modernizar tu negocio.**
+[**Cuéntame qué te está quitando tiempo.** No necesitas saber de tecnología.](https://nicolas-munoz-cabello.vercel.app/)
