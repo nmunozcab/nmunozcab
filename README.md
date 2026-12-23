@@ -6,7 +6,7 @@ Trabajo en ingeniería, calidad y gobierno de datos. Antes estuve 10 años entre
 
 Me gusta reducir el trabajo manual, ordenar la información y que la tecnología sea simple para quienes la usan.
 
-**[Prueba mi portafolio](https://nmunozcab.github.io/portafolio/)**: cuatro demos interactivas con datos ficticios.
+**[Prueba mi portafolio](https://nmunozcab.github.io/portafolio/)**: diez proyectos interactivos con datos ficticios.
 
 **Herramientas:** Python, SQL, PySpark, Databricks, Azure, Google Cloud, Power BI y Looker Studio, entre otras.
 
